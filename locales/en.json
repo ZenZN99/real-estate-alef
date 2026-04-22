@@ -1,0 +1,307 @@
+{
+  "IndexPage": {
+    "WhatsAppFloat": {
+      "tooltip": "Contact us via WhatsApp"
+    },
+    "Hero": {
+      "title": "ALEF Real Estate",
+      "subtitle": "Reliability and More...",
+      "description": "We market your real estate projects professionally and accelerate sales to reach your target audience efficiently.",
+      "cta": "Connect With Us",
+      "learnMore": "Learn More",
+      "scrollText": "Discover More",
+      "features": {
+        "professionalism": "High Professionalism",
+        "results": "Guaranteed Results",
+        "service": "Distinguished Service"
+      }
+    },
+    "About": {
+      "badge": "Who We Are",
+      "title": "ALEF Real Estate - Reliability and More",
+      "description": "ALEF Real Estate Marketing Company specializes in marketing and sales of unique real estate units. We believe that the success of real estate projects is not complete merely by implementing the highest quality standards, but actually begins by adopting effective marketing strategies that accelerate sales to reach the target audience efficiently and professionally, enhancing the brand's presence. Through a Saudi sales team, clients' aspirations turn into realistic solutions, seeking to ease the burden on real estate developers, to build a strategic partnership that achieves our clients' ambitions with confidence and success.",
+      "stats": {
+        "sales": "Sales Completed",
+        "contracts": "Exclusive Marketing Contracts",
+        "acceleration": "Sales Acceleration"
+      }
+    },
+    "Stats": {
+      "badge": "By The Numbers",
+      "title": "Our Achievements in Numbers",
+      "sales": {
+        "value": "40+",
+        "label": "Sales"
+      },
+      "acceleration": {
+        "value": "60%",
+        "label": "Accelerating sales pace to"
+      },
+      "contracts": {
+        "value": "100+ Million",
+        "label": "Value of Exclusive Contracts"
+      },
+      "database": {
+        "label": "Extensive database of interested clients"
+      }
+    },
+    "WhyUs": {
+      "badge": "Why ALEF Real Estate",
+      "title": "Professionalism and More",
+      "subtitle": "We provide comprehensive solutions to ensure your project's success",
+      "features": {
+        "trust": {
+          "title": "Increased Reliability",
+          "description": "Increasing reliability with clients"
+        },
+        "branding": {
+          "title": "Brand Enhancement",
+          "description": "Enhancing brand reflection"
+        },
+        "advertising": {
+          "title": "Quality Advertising Tools",
+          "description": "Quality advertising tools supporting project reach to target audience"
+        },
+        "portfolio": {
+          "title": "Professional Portfolio",
+          "description": "Preparing project portfolio and quality project photography"
+        },
+        "reports": {
+          "title": "Periodic Reports",
+          "description": "Preparing periodic reports on sales progress and marketing plans"
+        }
+      }
+    },
+    "Speed": {
+      "badge": "We are the fastest",
+      "title": "We Execute Deals Quickly and Professionally",
+      "features": {
+        "team": "Saudi sales team with high experience in sales.",
+        "followup": "Follow-up with all clients and communication with interested parties",
+        "promotion": "Professional media promotion",
+        "database": "Extensive client base",
+        "reach": "Greater presence across all real estate applications"
+      },
+      "stat": {
+        "acceleration": "Sales Acceleration"
+      }
+    },
+    "Execution": {
+      "badge": "We Execute Deals",
+      "title": "From Deposit to Key Handover",
+      "features": {
+        "office": "Complete sales office at the project location",
+        "journey": "The journey with the client starts from receiving the deposit and ends until key handover",
+        "experience": "High-quality sales experience focused on client satisfaction",
+        "documents": "Providing necessary legal documents to complete the sale smoothly"
+      },
+      "stats": {
+        "satisfaction": "Customer Satisfaction",
+        "support": "Continuous Support",
+        "deals": "Completed Deals"
+      }
+    },
+    "Services": {
+      "badge": "Our Services",
+      "title": "Our Services",
+      "subtitle": "Comprehensive services for your real estate project success",
+      "list": {
+        "office": "Providing a sales office at the project location",
+        "staff": "Providing specialized Saudi staff for project marketing",
+        "management": "Managing sales operations and accelerating bank financing",
+        "advertising": "Executing advertising and media work",
+        "digital": "Digital marketing through real estate platforms",
+        "launch": "Organizing an opening ceremony",
+        "legal": "Providing legal documents",
+        "design": "Coordinating with show apartment designers",
+        "exhibition": "Organizing an accompanying interactive exhibition",
+        "campaigns": "Managing and executing paid marketing campaigns",
+        "reports": "Providing monthly reports including sales, visits, numbers, and client feedback"
+      }
+    },
+    "Pricing": {
+      "badge": "Partnership Model",
+      "title": "Partnership Built on Success",
+      "description": "ALEF Real Estate's financial model is a professional and innovative model based on the principle of partnership in success, where the company bears all financial burdens related to marketing, from funded advertising campaigns, media presence, production of promotional materials, portfolio, and professional photography of projects, without charging the developer any upfront costs.",
+      "model": "The financial consideration is a percentage of the total value of actual sales achieved, ensuring tangible results for the developer and fair costs based on performance and achievement, not just effort, making the model more efficient, transparent, and profitable for both parties.",
+      "features": {
+        "noUpfront": "Zero Upfront Costs",
+        "noUpfrontDesc": "We bear all marketing expenses",
+        "percentage": "% of Sales",
+        "percentageDesc": "Fair compensation based on performance",
+        "partnership": "True Partnership",
+        "partnershipDesc": "Your success is our success"
+      }
+    },
+    "Contact": {
+      "badge": "Get In Touch",
+      "title": "Partnership Built on Success, Start Your Partnership Today",
+      "callUs": "Call Us",
+      "email": "Email",
+      "location": "Location",
+      "saudiArabia": "Kingdom of Saudi Arabia",
+      "available": "Always Available",
+      "connectWithUs": "Connect With Us"
+    }
+  },
+  "Error": {
+    "title": "Sorry, an unexpected error occurred!",
+    "description": "<p>We apologize for this error we encountered.</p><p>You can try <retry>reloading the page</retry> you were visiting.</p>"
+  },
+  "NotFoundPage": {
+    "title": "Page not found",
+    "description": "Sorry, please check the address bar in your browser or use the navigation to go to a known page.",
+    "retryButton": "Try again",
+    "contactSupport": "Contact support",
+    "goBack": "Go back",
+    "backToHome": "Back to home"
+  },
+  "LocaleLayout": {
+    "name": "ALEF Real Estate | For Marketing and Real Estate Development",
+    "short_name": "ALEF Real Estate",
+    "description": "Alef Real Estate is a Saudi company specialized in marketing residential projects. We build trust through professional strategies that connect developers with buyers and serve as the foundation for successful ventures.",
+    "keywords": [
+      "ALEF Real Estate",
+      "Real Estate Marketing",
+      "Real Estate Development",
+      "Residential Projects",
+      "Property Marketing Saudi Arabia",
+      "Real Estate Consulting",
+      "Project Development",
+      "Real Estate Solutions",
+      "Saudi Real Estate",
+      "Property Development"
+    ]
+  },
+  "LocaleSwitcher": {
+    "label": "Change language",
+    "locale": "{locale, select, ar {🇸🇦 Arabic} en {🇺🇸 English} other {Unknown}}"
+  },
+  "Header": {
+    "nav": {
+      "home": "Home",
+      "about": "About Us",
+      "services": "Our Services",
+      "contact": "Contact Us",
+      "project": "Our projects"
+    },
+    "cta": "Connect With Us",
+    "siteName": "ALEF Real Estate",
+    "siteDescription": "For Marketing and Real Estate Development",
+    "available24_7": "Available 24/7"
+  },
+  "Footer": {
+    "home": "Home",
+    "about": "About Us",
+    "quickLinks": "Quick Links",
+    "services": "Our Services",
+    "contactUs": "Contact Us",
+    "connectWithUs": "Connect With Us",
+    "phone": "Phone",
+    "email": "Email",
+    "location": "Location",
+    "copyright": "© {year} ALEF Real Estate. All rights reserved",
+    "companyDescription": "Alef Real Estate is a Saudi company specialized in marketing residential projects, building trust through professional strategies.",
+    "license": {
+      "number": "License Number",
+      "licenseNumber": "1200040345",
+      "licensedName": "Licensed Name",
+      "companyName": "Alef Al-Masaken Company",
+      "activity": "Real Estate Activity",
+      "activityDescription": "Fal for Brokerage and Marketing"
+    },
+    "marketing": "Real Estate Marketing",
+    "saudiArabia": "Kingdom of Saudi Arabia",
+    "socialMedia": {
+      "instagram": "Instagram",
+      "tiktok": "TikTok",
+      "email": "Email"
+    }
+  },
+
+  "projects": {
+    "title": "Our Real Estate Projects",
+    "detailsBtn": "View Details",
+    "1": {
+      "name": "MAZ Project 44",
+      "developer": "MAZ Real Estate Developer",
+      "description": "Luxury residential project in South Riyadh with modern design and high quality.",
+      "features": [
+        "No brokerage fees",
+        "Modern design",
+        "Prime location",
+        "25-year warranty",
+        "Immediate delivery",
+        "Up to 7.5% rental return",
+        "Luxury finishing",
+        "Extra outdoor spaces"
+      ]
+    },
+
+    "2": {
+      "name": "MAZ Project 45",
+      "developer": "MAZ Real Estate Developer",
+      "description": "Sold out completely.",
+      "features": ["Fully sold"]
+    },
+
+    "3": {
+      "name": "Al Anoud Residence 7",
+      "developer": "Al Anoud Residence",
+      "description": "Modern residential project offering premium units.",
+      "features": [
+        "Modern design",
+        "25-year warranty",
+        "Immediate delivery",
+        "Prime location",
+        "Up to 7.5% ROI",
+        "Luxury finishing",
+        "Outdoor spaces"
+      ]
+    },
+
+    "4": {
+      "name": "MAZ 46-47",
+      "developer": "MAZ Real Estate",
+      "description": "Luxury apartments with modern design and high-quality finishing.",
+      "features": [
+        "Prime location",
+        "No brokerage fees",
+        "Up to 7.5% ROI",
+        "Modern design",
+        "Luxury finishing",
+        "25-year warranty",
+        "Outdoor spaces",
+        "Immediate delivery"
+      ]
+    }
+  },
+
+  "projectNames": {
+    "maz44": "MAZ 44-43",
+    "maz45": "MAZ 45",
+    "alnoud7": "Alnoud Residence 7",
+    "maz46_47": "MAZ 46-47"
+  },
+  "projectsInterest": {
+    "name": "Your name",
+    "phone": "Your phone number",
+    "registerInterest": "Record your interest"
+  },
+  "ProjectDetails": {
+    "sar": "SAR",
+    "soldFull": "Sold",
+    "sold": "Sold at a rate of 5%",
+    "priceBefore": "Original Price",
+    "units": "Units",
+    "bathrooms": "Bathrooms",
+    "rooms": "Rooms",
+    "area": "Area",
+    "features": "Features",
+    "gallery": "Project Gallery",
+    "location": "View on map",
+    "call": "Call Now",
+    "whatsapp": "WhatsApp",
+    "saleProgress": "Sales Progress"
+  }
+}
